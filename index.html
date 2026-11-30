@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Geo Agro Report · Información satelital de tus lotes, en el celular</title>
-  <meta name="description" content="App Android para productores y agrónomos: dibujá tus lotes en el mapa y recibí informes con datos satelitales de CONAE y NASA, avisos y conclusiones para decidir en el campo.">
+  <meta name="description" content="App Android para productores y agrónomos: dibujá tu lote y recibí humedad del suelo, perfil de humedad, focos de calor, fusariosis y rinde esperado de trigo con datos de CONAE y NASA.">
   <link rel="canonical" href="https://geoagroreport.com.ar/">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <meta property="og:title" content="Geo Agro Report">
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="es_AR">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
@@ -24,7 +24,10 @@
     <a class="marca" href="#"><img src="assets/logo.svg" alt="">Geo Agro Report</a>
     <nav class="nav">
       <a href="#como-funciona">Cómo funciona</a>
-      <a href="#servicios">Servicios</a>
+      <a href="#plan">Plan</a>
+      <a href="#informe">Informe</a>
+      <a href="#capturas">Capturas</a>
+      <a href="#inmobiliarias">Inmobiliarias</a>
       <a href="#fuentes">Fuentes</a>
       <a href="#contacto" class="boton">Contacto</a>
     </nav>
@@ -37,125 +40,195 @@
       <div>
         <span class="etiqueta">App para Android · Argentina</span>
         <h1>Lo que el satélite ve de tu lote, <em>en el celular</em>.</h1>
-        <p class="bajada">Dibujá tus lotes en el mapa y Geo Agro Report arma el informe con datos satelitales de CONAE y NASA: humedad del suelo, focos de calor, rinde esperado y más. No solo el dato: una conclusión para decidir en el campo.</p>
+        <p class="bajada">Dibujá tu lote en el mapa y Geo Agro Report arma el informe con datos satelitales de CONAE y NASA: humedad del suelo, perfil de humedad, focos de calor, riesgo de anegamiento, fusariosis y rinde esperado de trigo. No solo el dato: qué significa para tu lote.</p>
         <div class="acciones">
           <a class="boton" href="#contacto">Quiero probarla</a>
-          <a class="boton claro" href="#servicios">Ver servicios</a>
+          <a class="boton claro" href="#informe">Ver el informe</a>
         </div>
         <p class="nota">Próximamente en Google Play.</p>
       </div>
-
-      <div class="mapa" aria-hidden="true">
-        <svg viewBox="0 0 400 400">
-          <defs>
-            <pattern id="surcos" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
-              <line x1="0" y1="0" x2="0" y2="10" stroke="#a9c48f" stroke-width="3"/>
-            </pattern>
-            <pattern id="surcos2" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
-              <line x1="0" y1="0" x2="0" y2="9" stroke="#d8c58a" stroke-width="3"/>
-            </pattern>
-          </defs>
-          <rect width="400" height="400" fill="#d6e3c3"/>
-          <polygon points="20,40 180,20 200,170 40,190" fill="url(#surcos)"/>
-          <polygon points="215,25 385,45 370,175 220,165" fill="url(#surcos2)"/>
-          <polygon points="30,210 200,190 210,380 25,375" fill="url(#surcos2)"/>
-          <polygon points="225,185 375,195 380,380 230,375" fill="url(#surcos)"/>
-          <path d="M0 200 C120 186 260 182 400 188" stroke="#f6f2e8" stroke-width="7" fill="none"/>
-          <path d="M210 0 C214 140 216 260 222 400" stroke="#f6f2e8" stroke-width="5" fill="none"/>
-          <polygon points="236,198 368,206 372,368 240,364" fill="rgba(62,138,90,.22)" stroke="#1f4d36" stroke-width="3.5" stroke-dasharray="9 6"/>
-          <circle cx="236" cy="198" r="6" fill="#1f4d36"/><circle cx="368" cy="206" r="6" fill="#1f4d36"/>
-          <circle cx="372" cy="368" r="6" fill="#1f4d36"/><circle cx="240" cy="364" r="6" fill="#1f4d36"/>
-        </svg>
-        <div class="tarjeta-flotante tf1"><b>Humedad del suelo</b>Húmedo arriba, seco abajo</div>
-        <div class="tarjeta-flotante tf2"><b>Focos de calor</b>Sin focos a 5 km</div>
-      </div>
+      <div class="telefono"><img src="assets/capturas/lote.jpg" alt="Informe de un lote en Geo Agro Report: mapa satelital del lote y humedad del suelo de 85 mm de agua útil"></div>
     </div>
   </section>
 
   <section id="como-funciona" class="alterna">
     <div class="contenedor">
       <div class="titulo-seccion">
-        <h2>Simple, como tiene que ser en el campo</h2>
-        <p>Sin computadora, sin descargar imágenes, sin saber de satélites.</p>
+        <h2>Cómo funciona</h2>
+        <p>Comprás hectáreas, marcás tus lotes y la app hace el resto. Sin computadora, sin descargar imágenes, sin saber de satélites.</p>
       </div>
-      <div class="pasos">
-        <div class="paso"><h3>Dibujá el lote</h3><p>Marcá el contorno sobre el mapa o cargá las coordenadas. Queda guardado en tu teléfono.</p></div>
-        <div class="paso"><h3>Recibí el informe</h3><p>La app procesa los productos satelitales de la zona y arma tarjetas claras, listas para compartir en PDF.</p></div>
-        <div class="paso"><h3>Vigilá tus lotes</h3><p>Activá avisos para enterarte de cambios importantes sin tener que entrar a mirar todos los días.</p></div>
+      <div class="pasos pasos-4">
+        <div class="paso"><h3>Comprá hectáreas</h3><p>Elegí un plan según la superficie que querés seguir, desde 100 ha. El plan dura 6 meses.</p></div>
+        <div class="paso"><h3>Marcá el lote</h3><p>Dibujá el contorno sobre el mapa o cargá las coordenadas. El lote queda guardado en tu teléfono.</p></div>
+        <div class="paso"><h3>Se descuentan las hectáreas</h3><p>La superficie del lote se descuenta de las hectáreas de tu plan. No importa cuántos lotes tengas: cuenta la superficie.</p></div>
+        <div class="paso"><h3>Mirá el informe de humedad</h3><p>Para cada lote marcado ves el informe: humedad del suelo, perfil de humedad, lluvia, focos de calor, fusariosis y rinde de trigo.</p></div>
       </div>
     </div>
   </section>
 
-  <section id="servicios">
+  <section id="plan">
+    <div class="contenedor plan-grid">
+      <div>
+        <div class="titulo-seccion" style="margin-bottom:0">
+          <h2>Tu plan es una bolsa de hectáreas</h2>
+          <p>Cada lote que marcás usa una parte de esa bolsa. La app te muestra siempre cuántas hectáreas usaste y cuántas te quedan.</p>
+        </div>
+        <ul class="lista-check">
+          <li><b>Se descuenta la superficie de cada lote</b> que marcás. A cambio, ese lote tiene su informe de humedad y el resto de las tarjetas durante el semestre.</li>
+          <li><b>Las hectáreas se usan por semestre:</b> si quitás un lote, sus hectáreas vuelven a estar disponibles recién cuando renovás el plan. La app te avisa antes de quitarlo.</li>
+          <li><b>Redibujar el mismo lote no descuenta de nuevo</b> si se superpone en más del 80 % con el anterior.</li>
+          <li><b>Una suscripción sirve para 2 teléfonos</b> a la vez.</li>
+          <li><b>A los 6 meses decidís si renovás.</b> Si no renovás, seguís viendo tus informes guardados.</li>
+        </ul>
+      </div>
+      <div class="ejemplo" aria-label="Ejemplo de uso de un plan de 500 hectáreas">
+        <div class="ejemplo-titulo">Ejemplo: plan de 500 ha</div>
+        <div class="fila"><span>Lote “El Bajo”</span><span>− 120 ha</span></div>
+        <div class="fila"><span>Lote “La Loma”</span><span>− 85 ha</span></div>
+        <div class="fila"><span>Lote “Ruta 9”</span><span>− 160 ha</span></div>
+        <div class="fila total"><span>Te quedan</span><span>135 ha</span></div>
+        <div class="resultado">Con esas 135 ha podés marcar más lotes hasta fin del semestre.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="informe" class="alterna">
     <div class="contenedor">
       <div class="titulo-seccion">
-        <h2>Servicios</h2>
-        <p>Cada servicio toma información satelital pública y la convierte en algo que se entiende y se usa.</p>
+        <h2>Qué trae el informe de cada lote</h2>
+        <p>Cada tarjeta muestra el dato, su evolución y una lectura en lenguaje de campo, con la fuente siempre a la vista.</p>
       </div>
       <div class="servicios">
         <article class="servicio">
           <div class="icono"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg></div>
           <h3>Humedad del suelo</h3>
-          <p>Humedad del lote y su perfil por capas en el tiempo, con datos de CONAE.</p>
+          <p>Agua útil en los primeros 50 cm, en milímetros y en %, comparada con la misma época de otros años.</p>
+        </article>
+        <article class="servicio">
+          <div class="icono"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg></div>
+          <h3>Evolución últimos 7 días</h3>
+          <p>Cómo cambió la humedad del lote en la semana, junto con la lluvia de cada día.</p>
+        </article>
+        <article class="servicio">
+          <div class="icono"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16"/></svg></div>
+          <h3>Perfil de humedad <span class="etiqueta-nueva">Nuevo</span></h3>
+          <p>Humedad por capas, de 0 a 2 metros, en los últimos 90 días. Muestra cuánta agua ganó la zona de raíces.</p>
         </article>
         <article class="servicio">
           <div class="icono"><svg viewBox="0 0 24 24"><path d="M12 22c4 0 7-2.8 7-6.5 0-3.2-2.2-5.4-3.6-7.3-.5 1.9-1.5 3-2.6 3.4C13.5 8 12.6 5 10 2c0 4-5 6.6-5 11.5C5 18.8 8 22 12 22z"/></svg></div>
-          <h3>Focos de calor</h3>
-          <p>Mapa de focos de calor del país, estado de cada foco y aviso cuando aparece uno cerca de tus lotes.</p>
+          <h3>Focos de calor <span class="etiqueta-nueva">Nuevo</span></h3>
+          <p>Focos de calor detectados por satélite en los últimos 7 días a menos de 5, 10 y 25 km del lote.</p>
+        </article>
+        <article class="servicio">
+          <div class="icono"><svg viewBox="0 0 24 24"><path d="M3 17c3-4 6-4 9 0s6 4 9 0"/><path d="M3 11c3-4 6-4 9 0s6 4 9 0"/></svg></div>
+          <h3>Agua en superficie</h3>
+          <p>Riesgo de anegamiento del lote a partir de imágenes satelitales.</p>
+        </article>
+        <article class="servicio">
+          <div class="icono"><svg viewBox="0 0 24 24"><path d="M4 14a8 8 0 0 1 16 0"/><path d="M12 14l4-4"/><path d="M3 18h18"/></svg></div>
+          <h3>Estatus hídrico de la zona</h3>
+          <p>Si llueve fuerte, ¿el suelo absorbe o escurre? Lluvia antecedente comparada con lo normal.</p>
         </article>
         <article class="servicio">
           <div class="icono"><svg viewBox="0 0 24 24"><path d="M12 21V8"/><path d="M12 8c0-3 2-5 5-5 0 3-2 5-5 5zM12 8C12 5 10 3 7 3c0 3 2 5 5 5z"/><path d="M12 14c0-2.5 2-4 4.5-4 0 2.5-2 4-4.5 4zM12 14c0-2.5-2-4-4.5-4 0 2.5 2 4 4.5 4z"/></svg></div>
+          <h3>Fusariosis de la espiga de trigo</h3>
+          <p>Índice de intensidad de la enfermedad en la zona, día por día.</p>
+        </article>
+        <article class="servicio">
+          <div class="icono"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div>
           <h3>Rinde esperado de trigo</h3>
-          <p>Escenarios de rinde por zona homogénea a partir de la anomalía de rinde de CONAE, con aviso si se espera una caída fuerte.</p>
+          <p>Escenarios de rinde de la zona comparados con un año normal, con aviso si viene una caída fuerte.</p>
+        </article>
+        <article class="servicio">
+          <div class="icono"><svg viewBox="0 0 24 24"><path d="M5 21c0-9 5-15 14-16-1 9-6 14-14 16z"/><path d="M5 21l8-8"/></svg></div>
+          <h3>Índice verde del cultivo (NDVI)</h3>
+          <p>Vigor del cultivo a partir de composiciones satelitales de 16 días.</p>
+        </article>
+      </div>
+
+      <h3 class="subtitulo-grupo" id="servicios">Otros servicios</h3>
+      <div class="servicios">
+        <article class="servicio">
+          <div class="icono"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg></div>
+          <h3>Focos de calor</h3>
+          <p>Los focos de calor de los últimos 7 días en toda la Argentina, junto a tus lotes.</p>
         </article>
         <article class="servicio">
           <div class="icono"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg></div>
           <h3>Radar NISAR</h3>
-          <p>Seguimiento de tus lotes con el radar NISAR de NASA, que ve a través de las nubes. Tendencias de humedad y cambios en el terreno.</p>
+          <p>Cambios y agua en tus lotes cada 6 a 12 días, con el radar de la NASA.</p>
         </article>
         <article class="servicio">
-          <div class="icono"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
-          <h3>Clima histórico NASA POWER</h3>
-          <p>Lluvia, temperatura y radiación diarias desde 1981 para tu lote, con lectura por cultivo y fecha de siembra.</p>
-        </article>
-        <article class="servicio">
-          <div class="icono"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg></div>
-          <h3>Informe para tasación</h3>
-          <p>Documento con todas las observaciones satelitales posibles de un campo, para sumar valor a la tasación. Pensado también para inmobiliarias rurales.</p>
-        </article>
-        <article class="servicio">
-          <div class="icono"><svg viewBox="0 0 24 24"><path d="M3 17c3-4 6-4 9 0s6 4 9 0"/><path d="M3 11c3-4 6-4 9 0s6 4 9 0"/></svg></div>
-          <h3>Riego</h3>
-          <p>Balance hídrico del lote para riego por pivote y subterráneo, a pedido.</p>
+          <div class="icono"><svg viewBox="0 0 24 24"><circle cx="9" cy="10" r="3"/><path d="M9 3v1M3 10H2M4.8 5.8l.7.7"/><path d="M8 20h9a4 4 0 0 0 0-8 5 5 0 0 0-9.5 1.5"/></svg></div>
+          <h3>NASA POWER</h3>
+          <p>El clima de tus lotes, con 40 años de datos de NASA.</p>
         </article>
         <article class="servicio">
           <div class="icono"><svg viewBox="0 0 24 24"><path d="M3 19l6-9 4 5 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg></div>
           <h3>Relieve y drenaje</h3>
-          <p>Elevación, pendientes y escurrimiento del lote para planificar el manejo del agua. <em>Próximamente.</em></p>
+          <p>Elevación, pendiente, drenaje y corte y relleno del lote, con curvas de nivel, perfiles y conclusiones: por dónde sale el agua y si hay bajos.</p>
+        </article>
+        <article class="servicio">
+          <div class="icono"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div>
+          <h3>Riego</h3>
+          <p>Balance de agua diario de tus lotes regados y cuándo conviene regar.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="alterna">
-    <div class="contenedor conclusion">
+  <section id="inmobiliarias">
+    <div class="contenedor plan-grid">
       <div>
+        <span class="etiqueta">Para inmobiliarias rurales</span>
         <div class="titulo-seccion" style="margin-bottom:0">
-          <h2>No solo el dato: la conclusión</h2>
-          <p>Un número suelto no ayuda a decidir. Geo Agro Report cruza la información y te dice qué significa para tu lote.</p>
+          <h2>Tasá campos con información satelital</h2>
+          <p>Sumale a la tasación un informe con todo lo que el satélite puede decir del campo: humedad del suelo, perfil de humedad, anegamiento, escurrimiento, focos de calor, rinde de la zona y más.</p>
         </div>
         <ul class="lista-check">
-          <li>Lecturas en lenguaje de campo, no en jerga satelital.</li>
-          <li>Comparación con la historia de la zona para saber si es normal o no.</li>
-          <li>Informes en PDF para compartir con el productor, el ingeniero o el tasador.</li>
-          <li>Funciona en el celular, donde estás.</li>
+          <li><b>Mismo plan por hectáreas:</b> marcás el campo y sus hectáreas se descuentan del plan durante 6 meses, igual que un lote.</li>
+          <li><b>Se actualiza solo cada semana</b> durante esos 6 meses y queda un historial de informes del campo, comparado siempre con el primero.</li>
+          <li><b>Lo que el satélite no ve lo completa el tasador:</b> estado de vivienda y galpones, alambrados, servicios, ocupación y situación legal.</li>
+          <li><b>Listo para compartir</b> con el comprador o el vendedor, y vos elegís si incluir las estimaciones orientativas.</li>
         </ul>
       </div>
-      <div class="ejemplo" aria-label="Ejemplo de conclusión">
-        <div class="fila"><span>Capa superficial</span><span>Húmeda</span></div>
-        <div class="fila"><span>Capas profundas</span><span>Secas</span></div>
-        <div class="fila"><span>Comparado con otros años</span><span>Por debajo</span></div>
-        <div class="resultado">“Húmedo arriba, seco abajo: no confiarse con la última lluvia.”</div>
+      <div class="ejemplo" aria-label="Partes del informe de tasación">
+        <div class="ejemplo-titulo">El informe del campo</div>
+        <div class="fila"><span>1 · Observaciones satelitales</span><span>Automático</span></div>
+        <div class="fila"><span>2 · Estimaciones orientativas</span><span>Opcional</span></div>
+        <div class="fila"><span>3 · Lo que el satélite no ve</span><span>Tasador</span></div>
+        <div class="resultado">Un documento que agrega valor a la tasación y a la publicación del campo.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="capturas" class="alterna">
+    <div class="contenedor">
+      <div class="titulo-seccion">
+        <h2>Así se ve la app</h2>
+        <p>Capturas reales de Geo Agro Report.</p>
+      </div>
+      <div class="galeria">
+        <figure>
+          <div class="telefono"><img src="assets/capturas/perfil-focos.jpg" alt="Tarjetas de perfil de humedad por capas y de focos de calor" loading="lazy"></div>
+          <figcaption><b>Perfil de humedad y focos de calor</b>Humedad por capas hasta 2 m y focos cercanos al lote.</figcaption>
+        </figure>
+        <figure>
+          <div class="telefono"><img src="assets/capturas/estatus-hidrico.jpg" alt="Tarjetas de agua en superficie y estatus hídrico de la zona" loading="lazy"></div>
+          <figcaption><b>Agua en superficie y estatus hídrico</b>Si el suelo absorbe o escurre la lluvia.</figcaption>
+        </figure>
+        <figure>
+          <div class="telefono"><img src="assets/capturas/fusariosis-rinde.jpg" alt="Tarjetas de fusariosis de la espiga y rinde esperado de trigo" loading="lazy"></div>
+          <figcaption><b>Fusariosis y rinde de trigo</b>Presión de la enfermedad y escenarios de rinde.</figcaption>
+        </figure>
+        <figure>
+          <div class="telefono"><img src="assets/capturas/relieve-drenaje.jpg" alt="Relieve y drenaje de un lote: mapa de elevación con curvas de nivel y conclusiones del relieve" loading="lazy"></div>
+          <figcaption><b>Relieve y drenaje</b>Elevación, curvas de nivel y por dónde sale el agua del lote.</figcaption>
+        </figure>
+        <figure>
+          <div class="telefono"><img src="assets/capturas/otros-servicios.jpg" alt="Menú de otros servicios de la app" loading="lazy"></div>
+          <figcaption><b>Otros servicios</b>Focos de calor, Radar NISAR, NASA POWER, Relieve y drenaje y Riego.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -176,16 +249,18 @@
     <div class="contenedor">
       <div class="titulo-seccion">
         <h2>Fuentes de información</h2>
-        <p>Trabajamos con productos satelitales públicos de agencias espaciales, leyendo sus manuales para interpretar bien cada dato.</p>
+        <p>Trabajamos con productos satelitales de agencias espaciales, leyendo sus manuales para interpretar bien cada dato.</p>
       </div>
       <div class="fuentes">
-        <span class="fuente"><b>CONAE</b> · Comisión Nacional de Actividades Espaciales</span>
+        <span class="fuente"><b>CONAE</b> · misión SAOCOM</span>
+        <span class="fuente"><b>CONAE</b> · GEOCatálogos</span>
+        <span class="fuente"><b>NASA</b> · GPM-IMERG</span>
+        <span class="fuente"><b>NASA</b> · FIRMS (VIIRS)</span>
         <span class="fuente"><b>NASA</b> · NISAR</span>
         <span class="fuente"><b>NASA</b> · POWER</span>
-        <span class="fuente"><b>Esri</b> · mapa base</span>
-        <span class="fuente"><b>Open-Meteo</b> · clima</span>
+        <span class="fuente"><b>Esri</b> · imagen satelital</span>
       </div>
-      <p class="aclaracion">Geo Agro Report es un desarrollo independiente. Las agencias mencionadas son la fuente de los datos y no respaldan ni son responsables de la App. Los informes son orientativos y no reemplazan la recorrida del lote ni el criterio profesional.</p>
+      <p class="aclaracion">Geo Agro Report es un desarrollo independiente. Las agencias mencionadas son la fuente de los datos y no respaldan ni son responsables de la App. Producto SAOCOM® © CONAE. Los informes son orientativos, muchos datos son de la zona y no del lote, y no reemplazan la recorrida del lote ni el criterio profesional.</p>
     </div>
   </section>
 
@@ -193,7 +268,7 @@
     <div class="contenedor">
       <div class="planes">
         <h2>Planes por hectárea</h2>
-        <p>Pagás por las hectáreas que querés seguir, sin importar cuántos lotes. Cooperativas, federaciones e inmobiliarias rurales: escribinos para sumarse a la prueba antes del lanzamiento.</p>
+        <p>Pagás por las hectáreas que querés seguir, sin importar cuántos lotes. Planes de 100 a 20.000 ha por 6 meses. Productores, cooperativas, federaciones e inmobiliarias rurales: escribinos para sumarse a la prueba antes del lanzamiento.</p>
         <a class="boton" href="mailto:geo.agro.report@gmail.com?subject=Quiero%20probar%20Geo%20Agro%20Report">geo.agro.report@gmail.com</a>
       </div>
     </div>
