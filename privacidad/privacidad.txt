@@ -1,0 +1,91 @@
+# Política de Privacidad – Geo Agro Report
+Versión 2026-11.5. Última actualización: noviembre de 2026.
+
+## 1. Alcance.
+Esta Política de Privacidad explica qué datos trata el Titular cuando una persona usa la App, para qué, con quién se comparten y cómo ejercer los derechos que reconoce la Ley 25.326 de Protección de los Datos Personales. Se aplica a los datos de personas humanas y, en lo pertinente, a los de personas jurídicas (art. 1, Ley 25.326). Forma parte de los Términos y Condiciones de Uso de Geo Agro Report (los “Términos”), se acepta junto con ellos en la pantalla inicial de la App y usa sus mismas definiciones: App, Titular, Usuario, Dispositivo móvil, Lote, Informe y Suscripción. “Dispositivo móvil” es el equipo en el que el Usuario usa la App: normalmente un teléfono celular inteligente, pero también una tableta u otro equipo compatible.
+1.2. **Principio de funcionamiento.** La App está diseñada para que la información del Usuario quede en su Dispositivo móvil. El Titular no tiene acceso a los Informes, Lotes, notas de voz, fotos ni riegos del Usuario. Su servidor recibe solo los datos mínimos que se detallan en la sección 2, para verificar la Suscripción y prestar algunas funciones.
+
+## 2. Qué datos se tratan, dónde quedan y quién los recibe.
+La mayor parte de la información queda solo en el Dispositivo móvil. El servidor del Titular recibe identificadores técnicos, sin nombre, ubicación exacta ni contenido de los Lotes.
+| Dato | Dónde se guarda | Quién lo recibe | Para qué |
+| Informes, nombres y contornos de Lotes, historial de avisos, riegos y configuración del servicio de riego, respuestas del Radar NISAR, cultivo, fecha de siembra y rindes cargados en NASA POWER, pendiente de diseño elegida en Relieve y drenaje | Solo en el Dispositivo móvil | Nadie, salvo que el Usuario los comparta | Uso propio del Usuario |
+| Notas de voz y fotos del Lote (las fotos, sin metadatos de ubicación) | Solo en el Dispositivo móvil | Nadie, salvo que el Usuario las comparta con el Informe | Apuntes del Usuario |
+| Ubicación del Dispositivo móvil (si se autoriza) | No se guarda | Nadie | Mostrar la posición en el mapa |
+| Coordenadas del Lote o área del mapa consultada, y dirección IP del Dispositivo móvil | Dispositivo móvil | CONAE, NASA (ORNL DAAC) y Esri, directamente desde el Dispositivo móvil | Obtener los datos satelitales y el mapa de fondo |
+| Comprobante de compra de Google Play (el servidor guarda solo una huella irreversible) | Servidor del Titular | Titular y Google | Verificar la Suscripción |
+| Certificado de integridad (Play Integrity) | No se guarda | Titular y Google | Verificar que la App y el Dispositivo móvil son genuinos |
+| Identificador aleatorio de instalación | Servidor del Titular | Titular | Limitar la Suscripción a dos instalaciones |
+| Identificador aleatorio y superficie de cada Lote del plan | Servidor del Titular, hasta la renovación | Titular | Llevar la cuenta de hectáreas |
+| Número de zona de suelo de CONAE | No se asocia al Usuario | Titular | Obtener el perfil de humedad por capas |
+| Celda de 0,1 grados (unos 11 km) en la que está el Lote | No se asocia al Usuario | Titular, que consulta Open-Meteo, la NASA (ASF DAAC), Earth Search (Element 84, AWS) y el modelo de elevación Copernicus DEM (AWS) sin datos del Usuario | Clima y mapa de uniformidad del servicio de riego, datos del Radar NISAR y elevación de la sección Relieve y drenaje |
+| Celda de 0,5 grados (unos 50 km) en la que está el Lote | No se asocia al Usuario | Titular, que consulta NASA POWER, Georef y el Ministerio de Agricultura, Ganadería y Pesca sin datos del Usuario | Clima y rinde de la zona de la sección NASA POWER |
+| Estado y fecha de la solicitud del servicio de riego | Servidor del Titular, asociado a la huella de la Suscripción | Titular | Habilitar el servicio de riego |
+| Código, fecha, producto y resultado de cada solicitud de arrepentimiento o de baja | Servidor del Titular, asociado a la huella de la Suscripción, y en el Dispositivo móvil | Titular y Google | Procesar el Botón de arrepentimiento y el Botón de baja, y atender reclamos |
+| Datos técnicos de conexión: dirección IP, fecha y hora, tipo de consulta | Registros del servidor, por 30 días | Titular y su proveedor de alojamiento | Seguridad, prevención de abusos y diagnóstico de fallas |
+| Datos de pago | No los recibe el Titular | Google Play y el emisor del medio de pago | Cobro de la Suscripción |
+| Correo y datos que el Usuario envíe al escribir al Titular | Casilla de correo del Titular | Titular | Responder consultas y reclamos |
+El Titular no recolecta nombre, documento, teléfono ni correo del Usuario para usar la App. Solo los conoce si el Usuario se los envía al contactarlo.
+La App no incluye herramientas de terceros para estadísticas de uso, informes de fallas ni publicidad. Google Play puede recopilar por su cuenta estadísticas e informes de fallas, según la configuración del Dispositivo móvil y las políticas de Google.
+
+## 3. Finalidades y bases legales.
+3.1. **Finalidades.** El Titular trata los datos de la sección 2 solo para:
+a) verificar la Suscripción y su uso en hasta dos instalaciones;
+b) llevar la cuenta de hectáreas del plan;
+c) entregar el perfil de humedad por capas, la lista de focos de calor, el clima y los índices de Sentinel-2 del servicio de riego, los datos del Radar NISAR, el clima de NASA POWER y la elevación de Relieve y drenaje;
+d) proteger la seguridad del servidor, prevenir el uso fraudulento y diagnosticar fallas;
+e) procesar las solicitudes de arrepentimiento y de baja; y
+f) responder consultas, reclamos y solicitudes de derechos.
+No los usa para elaborar perfiles, para publicidad dirigida ni para fines distintos o incompatibles con estos (art. 4, inc. 3, Ley 25.326).
+3.2. **Bases legales.** Los tratamientos de las letras a) a e) son necesarios para cumplir el contrato que el Usuario celebra al aceptar los Términos, supuesto en el que la ley no exige un consentimiento separado (art. 5, inc. 2, ap. d, Ley 25.326). Las funciones opcionales (ubicación del Dispositivo móvil, micrófono, notificaciones y avisos) dependen del consentimiento expreso que el Usuario da al activarlas, y que puede revocar en cualquier momento.
+3.3. **Datos sensibles.** La App no pide ni trata datos sensibles. El Usuario debe evitar incluirlos en sus notas de voz o fotos.
+
+## 4. Terceros, cesiones y transferencias internacionales.
+4.1. **El Titular no vende datos.** No cede los datos de la sección 2 a terceros, salvo en los casos de esta sección o cuando lo exija una ley o una orden judicial (art. 11, Ley 25.326).
+4.2. **Proveedor de alojamiento.** Google Cloud aloja el servidor del Titular en la región southamerica-east1 (San Pablo, Brasil). Trata los datos solo para prestar ese servicio y por cuenta del Titular.
+4.3. **Servicios que el Usuario usa a través de la App.** Estos servicios reciben datos directamente desde el Dispositivo móvil y los tratan según sus propias políticas, sin intervención del Titular:
+- Google Play, para la compra, el cobro y la verificación de la Suscripción, y para la revocación o la cancelación que el Usuario pida con los botones de la App.
+- CONAE, que recibe las coordenadas del Lote para entregar los datos de humedad, lluvia, agua en superficie, estatus hídrico, fusariosis y rinde de trigo.
+- NASA, a través de ORNL DAAC (Estados Unidos), que recibe las coordenadas del Lote para entregar la temperatura de superficie y el NDVI.
+- Esri (Estados Unidos), que recibe el área del mapa que se visualiza para entregar la imagen de fondo.
+- El motor de texto a voz del Dispositivo móvil, que recibe solo el texto de las pantallas que el Usuario elige escuchar, sin datos del Usuario.
+En todos los casos reciben también la dirección IP del Dispositivo móvil, como ocurre en cualquier conexión a internet. El servidor del Titular, por su parte, descarga datos de NASA FIRMS, de la NASA (ASF DAAC), de CONAE, de Open-Meteo, de Earth Search (imágenes Sentinel-2) y del Servicio Georef sin enviarles ningún dato de los Usuarios.
+4.4. **Transferencias internacionales.** Algunos de esos servicios funcionan fuera de la Argentina, y el servidor del Titular se aloja en Brasil (punto 4.2). La ley prohíbe transferir datos personales a países u organismos que no proporcionen niveles de protección adecuados (art. 12, Ley 25.326). El Titular se obliga a alojar su servidor en un país con protección adecuada o bajo garantías contractuales que aseguren un nivel de protección equivalente. El envío de coordenadas desde el Dispositivo móvil a NASA y Esri se informa al Usuario en la pantalla inicial y en esta Política antes de usar la App.
+4.5. **Lo que el Usuario comparte.** Cuando el Usuario comparte un Informe, una copia de seguridad o sus fotos y notas por mensajería, correo o almacenamiento en la nube, el destino y el uso posterior quedan fuera del control y de la responsabilidad del Titular.
+
+## 5. Permisos del Dispositivo móvil y publicidad.
+La App pide solo los permisos que necesita cada función. Todos son opcionales y se pueden revocar desde los ajustes del Dispositivo móvil.
+| Permiso | Para qué se usa | Si no se otorga |
+| Ubicación | Mostrar la posición en el mapa y ayudar a ubicar el Lote. No se guarda ni se envía al servidor del Titular. | Se puede dibujar el Lote o ingresar sus coordenadas. |
+| Micrófono | Grabar notas de voz, solo mientras el Usuario mantiene activa la grabación. | No se pueden grabar notas de voz. |
+| Notificaciones | Enviar el parte diario y las alertas que el Usuario active, y el aviso de habilitación del servicio de riego. | No se reciben avisos. |
+| Cámara | La App no la pide: las fotos llegan desde la aplicación de cámara del Dispositivo móvil. | No aplica. |
+**Publicidad.** Hoy la App no muestra publicidad. Si en el futuro incluye anuncios que requieran tratar datos del Dispositivo móvil o del Usuario, esta Política se actualizará antes de hacerlo y, cuando la ley lo exija, se pedirá consentimiento previo (art. 27, Ley 25.326).
+
+## 6. Conservación y seguridad.
+6.1. **Plazos de conservación.** Los datos se destruyen cuando dejan de ser necesarios para su finalidad (art. 4, inc. 7, Ley 25.326):
+- Huella del comprobante e identificadores de instalación: mientras la Suscripción esté vigente y hasta 12 meses después de su fin, para atender reclamos.
+- Identificadores y superficies de Lotes: hasta la renovación siguiente del plan; los Lotes quitados se descartan al renovarse.
+- Solicitudes de arrepentimiento y de baja: 3 años desde la solicitud, plazo de prescripción de las acciones del consumidor (art. 50, Ley 24.240).
+- Perfil de humedad por zona: un día. Clima, datos del Radar NISAR, de NASA POWER y elevación por celda, y rinde por departamento: el tiempo necesario para no repetir consultas; no contienen datos del Usuario.
+- Registros técnicos de conexión: 30 días.
+- Correos de consultas y reclamos: el tiempo necesario para resolverlos y, después, el que exijan los plazos legales de reclamo.
+La información guardada en el Dispositivo móvil se elimina cuando el Usuario la borra o desinstala la App, y el Titular no puede recuperarla.
+6.2. **Seguridad.** El Titular adopta medidas técnicas y organizativas para proteger los datos de su servidor contra adulteración, pérdida o acceso no autorizado (art. 9, Ley 25.326): comunicaciones cifradas, una huella irreversible en lugar del comprobante de compra, identificadores aleatorios sin datos personales y acceso al servidor restringido a quienes lo administran. En el Dispositivo móvil, la información queda en el almacenamiento privado de la App, y las copias de seguridad se cifran con una clave que solo conoce el Usuario.
+
+## 7. Derechos de los titulares de los datos.
+7.1. **Derechos.** El titular de los datos puede pedir:
+- Acceso a los datos que el Titular tenga sobre él. Se responde dentro de los 10 días corridos (art. 14, Ley 25.326).
+- Rectificación, actualización o supresión de datos inexactos, incompletos o que ya no sean necesarios. Se resuelve dentro de los 5 días hábiles (art. 16, Ley 25.326).
+- Revocación del consentimiento para las funciones opcionales, desde los ajustes del Dispositivo móvil o desactivándolas en la App.
+La rectificación, la actualización y la supresión son gratuitas (art. 19, Ley 25.326).
+7.2. **Cómo ejercerlos.** Escribiendo a geo.agro.report@gmail.com e indicando qué derecho se ejerce. Como el Titular no conoce el nombre de los Usuarios, para identificar sus datos en el servidor podrá pedir el número de pedido de Google Play, con el que localiza la huella de la Suscripción. Los datos guardados solo en el Dispositivo móvil los controla directamente el Usuario: puede consultarlos, corregirlos o borrarlos desde la App en cualquier momento.
+7.3. **Información legal.** El titular de los datos personales tiene la facultad de ejercer el derecho de acceso a los mismos en forma gratuita a intervalos no inferiores a seis meses, salvo que se acredite un interés legítimo al efecto conforme lo establecido en el artículo 14, inciso 3 de la Ley Nº 25.326.
+La AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, en su carácter de Órgano de Control de la Ley Nº 25.326, tiene la atribución de atender las denuncias y reclamos que interpongan quienes resulten afectados en sus derechos por incumplimiento de las normas vigentes en materia de protección de datos personales.
+
+## 8. Menores, cambios y contacto.
+8.1. **Menores de edad.** La App está destinada a la gestión de establecimientos agropecuarios y no está dirigida a menores de 18 años. El Titular no recolecta a sabiendas datos de menores.
+8.2. **Cambios.** Si el Titular modifica esta Política, lo informará en la App al abrirla y, si el Usuario informó un correo, también por ese medio, con al menos 30 días corridos de anticipación. Los cambios que amplíen los datos tratados, sus finalidades o sus destinatarios requieren que el Usuario acepte la nueva versión en forma expresa en la pantalla inicial; el silencio y el simple uso de la App no se consideran aceptación. Si no la acepta, rige lo previsto en la cláusula 13 de los Términos. La versión vigente está siempre disponible en la pantalla inicial y en el menú de la App, y en https://geoagroreport.com.ar/privacidad.
+8.3. **Contacto.** Consultas sobre esta Política o sobre el tratamiento de datos: geo.agro.report@gmail.com, Las Heras 530, Los Cóndores, provincia de Córdoba.
+
+## 9. Responsable.
+El responsable de la base de datos es Marcos Gastón Cucatti (el “Titular”), CUIL 20-33752266-2, con domicilio en Las Heras 530, Los Cóndores, provincia de Córdoba y correo electrónico geo.agro.report@gmail.com, que ofrece la App Geo Agro Report.
