@@ -13,7 +13,7 @@ img{max-width:100%;display:block}
 .contenedor{max-width:var(--ancho);margin:0 auto;padding:0 24px}
 
 /* Encabezado */
-.top{position:sticky;top:0;z-index:20;background:rgba(246,242,232,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.top{position:sticky;top:0;z-index:20;background:rgba(242,246,252,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
 .top .contenedor{display:flex;align-items:center;justify-content:space-between;height:68px}
 .marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Figtree",system-ui,sans-serif;font-weight:600;font-size:1.2rem;color:var(--verde)}
 .marca img{width:36px;height:36px}
@@ -133,3 +133,4 @@ footer a{color:var(--tinta-2)}
 .ejemplo .fila.total{border-bottom:0;font-size:1.05rem}
 .ejemplo .fila.total span{color:#fff;font-weight:700}
 .ejemplo .fila.total span:last-child{color:var(--trigo)}
+.marca img{border-radius:9px}
