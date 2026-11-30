@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Términos y condiciones · Geo Agro Report</title>
+  <link rel="canonical" href="https://geoagroreport.com.ar/terminos/">
+  <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="contenedor">
+    <a class="marca" href="../"><img src="../assets/logo.svg" alt="">Geo Agro Report</a>
+    <nav class="nav"><a href="../" class="boton claro">Volver al inicio</a></nav>
+  </div>
+</header>
+<main class="legal">
+  <h1>Términos y condiciones</h1>
+  <p class="vigencia">Texto vigente de la App Geo Agro Report. <a href="terminos.txt" download>Descargar en texto</a></p>
+  <div id="texto" class="texto-plano">Cargando…</div>
+  <noscript><p>Podés leer el texto completo en <a href="terminos.txt">terminos.txt</a>.</p></noscript>
+</main>
+<footer>
+  <div class="contenedor">
+    <div>© Geo Agro Report · Los Cóndores, Córdoba, Argentina</div>
+    <nav><a href="../privacidad/">Política de privacidad</a><a href="../terminos/">Términos y condiciones</a><a href="mailto:geo.agro.report@gmail.com">Contacto</a></nav>
+  </div>
+</footer>
+<script>
+// Muestra el mismo .txt que usa la App (legal/terminos.txt), así hay una sola fuente del texto.
+fetch('terminos.txt',{cache:'no-cache'})
+  .then(r=>{ if(!r.ok) throw 0; return r.text(); })
+  .then(t=>{ document.getElementById('texto').textContent=t; })
+  .catch(()=>{ document.getElementById('texto').outerHTML='<p class="pendiente">El texto se está actualizando. Mientras tanto, pedilo a geo.agro.report@gmail.com.</p>'; });
+</script>
+</body>
+</html>
